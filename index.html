@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript MCQ Quiz</title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>JavaScript MCQ Quiz</h1>
+
+    <form id="quizForm">
+
+        <div class="question">
+            <p>1. Which keyword is used to declare a variable in JavaScript?</p>
+            <input type="radio" name="q1" value="a"> int<br>
+            <input type="radio" name="q1" value="b"> let<br>
+            <input type="radio" name="q1" value="c"> string<br>
+            <input type="radio" name="q1" value="d"> char
+        </div>
+
+        <div class="question">
+            <p>2. Which method selects an HTML element by its ID?</p>
+            <input type="radio" name="q2" value="a"> querySelectorAll()<br>
+            <input type="radio" name="q2" value="b"> getElementById()<br>
+            <input type="radio" name="q2" value="c"> createElement()<br>
+            <input type="radio" name="q2" value="d"> append()
+        </div>
+
+        <div class="question">
+            <p>3. Which method adds an event listener?</p>
+            <input type="radio" name="q3" value="a"> addEventListener()<br>
+            <input type="radio" name="q3" value="b"> appendChild()<br>
+            <input type="radio" name="q3" value="c"> remove()<br>
+            <input type="radio" name="q3" value="d"> getElement()
+        </div>
+
+        <div class="question">
+            <p>4. Which symbol is used for strict equality?</p>
+            <input type="radio" name="q4" value="a"> =<br>
+            <input type="radio" name="q4" value="b"> ==<br>
+            <input type="radio" name="q4" value="c"> ===<br>
+            <input type="radio" name="q4" value="d"> !=
+        </div>
+
+        <div class="question">
+            <p>5. Which method creates a new HTML element?</p>
+            <input type="radio" name="q5" value="a"> append()<br>
+            <input type="radio" name="q5" value="b"> createElement()<br>
+            <input type="radio" name="q5" value="c"> querySelector()<br>
+            <input type="radio" name="q5" value="d"> remove()
+        </div>
+
+        <div class="question">
+            <p>6. What does Math.random() return?</p>
+            <input type="radio" name="q6" value="a"> A random integer only<br>
+            <input type="radio" name="q6" value="b"> A number from 1 to 10<br>
+            <input type="radio" name="q6" value="c"> A random number from 0 (inclusive) to 1 (exclusive)<br>
+            <input type="radio" name="q6" value="d"> Always 0
+        </div>
+
+        <div class="question">
+            <p>7. Which property changes the text of an HTML element?</p>
+            <input type="radio" name="q7" value="a"> innerHTML<br>
+            <input type="radio" name="q7" value="b"> textContent<br>
+            <input type="radio" name="q7" value="c"> Both A and B<br>
+            <input type="radio" name="q7" value="d"> None
+        </div>
+
+        <div class="question">
+            <p>8. Which method removes an HTML element?</p>
+            <input type="radio" name="q8" value="a"> append()<br>
+            <input type="radio" name="q8" value="b"> createElement()<br>
+            <input type="radio" name="q8" value="c"> remove()<br>
+            <input type="radio" name="q8" value="d"> add()
+        </div>
+
+        <div class="question">
+            <p>9. What does e.preventDefault() do?</p>
+            <input type="radio" name="q9" value="a"> Stops JavaScript<br>
+            <input type="radio" name="q9" value="b"> Prevents the browser's default action<br>
+            <input type="radio" name="q9" value="c"> Deletes an element<br>
+            <input type="radio" name="q9" value="d"> Creates an event
+        </div>
+
+        <div class="question">
+            <p>10. Which property gives the horizontal mouse position?</p>
+            <input type="radio" name="q10" value="a"> clientY<br>
+            <input type="radio" name="q10" value="b"> screenY<br>
+            <input type="radio" name="q10" value="c"> clientX<br>
+            <input type="radio" name="q10" value="d"> pageY
+        </div>
+
+        <button type="submit">Submit Quiz</button>
+
+    </form>
+
+    <div id="result"></div>
+    <div id="answers"></div>
+
+</div>
+</body>
+<script src="./mcq.js"></script>
+</html>
